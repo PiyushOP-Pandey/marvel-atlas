@@ -1,0 +1,22 @@
+{
+  "name": "Marvel Multiverse Atlas",
+  "short_name": "Marvel Atlas",
+  "description": "An independent watch guide to the Marvel multiverse.",
+  "display": "standalone",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "start_url": "./",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "assets/icon192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "assets/icon512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
